@@ -17,7 +17,7 @@ public class Main {
 
         product[4] = new Product("School Bag", "Accessories", 18000);
 
-        System.out.println("===== PRODUCT MANAGEMENT SYSTEM =====");
+        System.out.println("--PRODUCT MANAGEMENT SYSTEM--");
 
         for (int i = 0; i < product.length; i++) {
             System.out.println(product[i]);

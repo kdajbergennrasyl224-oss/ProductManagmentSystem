@@ -7,13 +7,11 @@ public class Product {
 
     private static int idGenerator = 1;
 
-    // No-argument constructor
     public Product() {
         this.id = idGenerator;
         idGenerator++;
     }
 
-    // Parameterized constructor
     public Product(String name, String category, double price) {
         this.id = idGenerator;
         idGenerator++;
@@ -23,7 +21,7 @@ public class Product {
         this.price = price;
     }
 
-    // Getters
+
     public int getId() {
         return id;
     }
@@ -40,7 +38,7 @@ public class Product {
         return price;
     }
 
-    // Setters
+
     public void setName(String name) {
         this.name = name;
     }
@@ -53,7 +51,7 @@ public class Product {
         this.price = price;
     }
 
-    // toString
+
     @Override
     public String toString() {
         return "ID: " + id +
